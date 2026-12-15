@@ -1,0 +1,15 @@
+[project]
+name = "gpu-media-agent"
+version = "0.1.0"
+description = "An AI agent that runs its own GPUs for image generation, with an image judge"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "nbconvert>=7.18.0",
+    "nebius-serverless>=0.2.1,<0.3",
+    "pillow>=13.0.0",
+    "pydantic-ai>=2.81.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
